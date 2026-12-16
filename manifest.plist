@@ -13,6 +13,22 @@
 					<key>url</key>
 					<string>https://github.com/bosskin-pro/monetka-ipa/releases/download/v6.87.0/monetka.6.87.0.ipa</string>
 				</dict>
+				<dict>
+					<key>kind</key>
+					<string>display-image</string>
+					<key>needs-shine</key>
+					<false/>
+					<key>url</key>
+					<string>https://bosskin.ru/app-icons/monetka.png</string>
+				</dict>
+				<dict>
+					<key>kind</key>
+					<string>full-size-image</string>
+					<key>needs-shine</key>
+					<false/>
+					<key>url</key>
+					<string>https://bosskin.ru/app-icons/monetka.png</string>
+				</dict>
 			</array>
 			<key>metadata</key>
 			<dict>
